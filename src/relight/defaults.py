@@ -1,0 +1,8 @@
+from .presets import DEFAULT_SHADOWS, build_prompt
+
+DEFAULT_PROMPT = build_prompt(DEFAULT_SHADOWS)
+DEFAULT_MAX_SIDE = 768
+DEFAULT_STEPS = 4
+DEFAULT_GUIDANCE = 1.0
+DEFAULT_SEED = 928374651
+DEFAULT_MODEL_ID = "gabrielemidulla/FLUX.2-klein-9B-SDNQ-4bit-dynamic-svd-r32"

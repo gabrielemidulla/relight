@@ -1,0 +1,40 @@
+# Secrets / local IDE
+.cursor/
+.env
+.env.local
+.env.*.local
+!.env.example
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+envs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local data & weights (too large for git)
+models/
+inputs/
+masked/
+outputs/
+envs/
+.venv/
+**/.cache/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.jpg
+*.jpeg
+*.png
+!.github/assets/
+!.github/assets/**
+
+# OS
+.DS_Store
+Thumbs.db
+docker/

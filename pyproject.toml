@@ -1,0 +1,10 @@
+[project]
+name = "relight"
+version = "0.1.0"
+description = "Product photo relighting for ecommerce (FLUX.2 Klein on Runpod Serverless)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,12 @@
+# torch/torchvision come from the pytorch base image — do not reinstall here.
+runpod>=1.7.0
+accelerate
+safetensors
+transformers>=4.45.0
+sentencepiece
+protobuf
+pillow
+numpy
+huggingface_hub
+sdnq>=0.2.3
+git+https://github.com/huggingface/diffusers.git
